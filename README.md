@@ -1,6 +1,12 @@
 # KNOX Signature wedding proposal | Wedy Pro
 Build one reusable KNOX Signature proposal in Wedy. Start with the [implementation brief and six pricing tests](Wedy.md).
 
+## Fonts for Wedy
+
+[Download the KNOX font package](https://raw.githubusercontent.com/hotlistai/knox-wedy-handoff/main/fonts/KNOX-Wedy-Fonts.zip) or open `fonts/KNOX-Wedy-Fonts.zip` in the downloaded project. It contains Playfair Display and Inter, upright and italic variable TTFs, both SIL Open Font Licenses and setup notes.
+
+For the closest match, use the [proposal CSS](style.css) system font stacks with Iowan Old Style for headings and prices and Helvetica Neue for body text and controls. If Wedy requires uploads, preview Playfair Display for headings and prices and Inter for body text and controls. Check italic emphasis, headline wrapping and price alignment on mobile and desktop before approval.
+
 ## Preview the design
 
 1. Download the ZIP and unzip it, or clone this repository.

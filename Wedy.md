@@ -2,6 +2,8 @@
 
 Please build one reusable post-consultation wedding proposal from the enclosed V2 reference. Show us two private test quotes using fictional names, separate test inboxes and different vertical clips. Keep delivery and real charges off.
 
+See [Fonts for Wedy](README.md#fonts-for-wedy) for the font download, licenses and preview guidance.
+
 ## What changes with each quote
 
 1. Enter display names, wedding date, city, exact room or venue, coverage, price and applicable logistics. Use the same fields throughout the page. Keep legal signer names and verified emails separate. Hide missing hours and zero fees. Confirm venue discrepancies before contract creation.
